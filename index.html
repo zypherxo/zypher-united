@@ -1,0 +1,187 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZYPHER UNITED | Cyber Frost</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#050b12;color:#eafcff;font-family:Arial,sans-serif;overflow-x:hidden}
+:root{--cyan:#00e5ff;--ice:#eafcff;--panel:#0c1a27}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:10;overflow:hidden}
+.flake{position:absolute;top:-30px;color:#b9f5ff;opacity:.65;
+text-shadow:0 0 12px #00e5ff;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+header{position:sticky;top:0;z-index:20;background:#07111bed;
+border-bottom:1px solid #164052;padding:20px 7%;
+display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:21px;font-weight:900;letter-spacing:2px;color:var(--cyan);text-shadow:0 0 15px #00e5ff66}
+nav a{color:#c5dbe6;text-decoration:none;margin-left:17px;font-size:13px}
+nav a:hover{color:var(--cyan)}
+.hero{min-height:85vh;padding:100px 8%;display:flex;flex-direction:column;justify-content:center;
+background:radial-gradient(ellipse at 80% 45%,#10394c 0%,#0b1927 35%,#050b12 75%)}
+.tag{color:var(--cyan);letter-spacing:4px;font-size:12px;font-weight:bold}
+h1{font-size:clamp(44px,9vw,88px);line-height:1.05;margin:22px 0}
+h1 span{color:var(--cyan);text-shadow:0 0 25px #00e5ff66}
+.hero p{color:#a9c2d1;max-width:550px;font-size:17px}
+.btn{display:inline-block;margin-top:30px;padding:15px 26px;background:var(--cyan);
+color:#041018;text-decoration:none;font-weight:900;border-radius:5px;
+box-shadow:0 0 22px #00e5ff44;width:fit-content}
+section{padding:80px 8%;scroll-margin-top:75px}
+h2{font-size:35px;margin:15px 0}
+.sub{color:#9db5c5;margin-bottom:30px;line-height:1.7}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px}
+.card{background:linear-gradient(145deg,#112535,#09131e);border:1px solid #164052;
+border-radius:10px;padding:25px;transition:.3s}
+.card:hover{border-color:var(--cyan);transform:translateY(-5px);box-shadow:0 0 20px #00e5ff20}
+.card h3{color:var(--cyan);margin-bottom:10px}
+.card p{color:#a9bdca;font-size:14px}
+form{max-width:650px;background:#0c1a27;padding:25px;border:1px solid #164052;border-radius:12px}
+label{display:block;margin:16px 0 7px;font-size:14px;color:#c8e4ed}
+input,select,textarea{width:100%;padding:14px;background:#06111b;color:white;
+border:1px solid #315064;border-radius:5px;font-size:15px}
+input:focus,select:focus{outline:1px solid var(--cyan)}
+button{margin-top:22px;width:100%;padding:15px;background:var(--cyan);color:#041018;
+border:0;border-radius:5px;font-weight:900;font-size:15px;cursor:pointer}
+.rules{padding-left:22px;color:#b4cbd7}
+.rules li{margin:12px 0}
+footer{text-align:center;padding:35px;background:#07111b;border-top:1px solid #164052;color:#8faab9}
+@media(max-width:600px){
+header{padding:15px 5%;flex-wrap:wrap;gap:12px}
+nav{width:100%;display:flex;justify-content:space-between}
+nav a{margin:0;font-size:12px}
+.hero{padding:80px 6%}
+section{padding:65px 6%}
+}
+</style>
+</head>
+<body>
+
+<div class="snow" aria-hidden="true">
+<span class="flake" style="left:5%;animation-duration:12s;font-size:17px">❄</span>
+<span class="flake" style="left:13%;animation-duration:17s;animation-delay:3s;font-size:12px">✦</span>
+<span class="flake" style="left:23%;animation-duration:14s;animation-delay:1s;font-size:20px">❄</span>
+<span class="flake" style="left:34%;animation-duration:19s;animation-delay:5s;font-size:13px">❅</span>
+<span class="flake" style="left:45%;animation-duration:13s;animation-delay:2s;font-size:18px">❄</span>
+<span class="flake" style="left:56%;animation-duration:16s;animation-delay:4s;font-size:12px">✦</span>
+<span class="flake" style="left:66%;animation-duration:20s;animation-delay:1s;font-size:20px">❅</span>
+<span class="flake" style="left:76%;animation-duration:15s;animation-delay:6s;font-size:15px">❄</span>
+<span class="flake" style="left:87%;animation-duration:18s;animation-delay:2s;font-size:13px">✦</span>
+<span class="flake" style="left:96%;animation-duration:14s;animation-delay:5s;font-size:19px">❄</span>
+</div>
+
+<header>
+<div class="logo">ZYPHER UNITED</div>
+<nav>
+<a href="#home">HOME</a>
+<a href="#about">ABOUT</a>
+<a href="#roles">ROLES</a>
+<a href="#join">JOIN</a>
+</nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+<div class="tag">❄ BGMI ESPORTS COMMUNITY ❄</div>
+<h1>ONE TEAM.<br><span>ONE UNITED.</span></h1>
+<p>Play together. Rise together. Join ZYPHER UNITED — a community for casual players and competitive warriors.</p>
+<a class="btn" href="#join">JOIN THE UNITED ↗</a>
+</section>
+
+<section id="about">
+<div class="tag">WHO WE ARE</div>
+<h2>More Than A Clan.</h2>
+<p class="sub">Built on teamwork, friendship and competitive spirit. Every player gets a chance to be part of the United.</p>
+<div class="cards">
+<div class="card"><h3>FOUNDER</h3><p>ZYPHERXO</p></div>
+<div class="card"><h3>OPEN RECRUITMENT</h3><p>Every tier and experience level welcome.</p></div>
+<div class="card"><h3>OUR COMMUNITY</h3><p>Casual fun and competitive gameplay.</p></div>
+</div>
+</section>
+
+<section id="roles">
+<div class="tag">FIND YOUR POSITION</div>
+<h2>Choose Your Role.</h2>
+<p class="sub">Every player matters. Find your place in the squad.</p>
+<div class="cards">
+<div class="card"><h3>ASSAULTER</h3><p>Frontline action and team pushes.</p></div>
+<div class="card"><h3>SNIPER</h3><p>Long-range support and precision.</p></div>
+<div class="card"><h3>SUPPORT</h3><p>Cover and backup for teammates.</p></div>
+<div class="card"><h3>IGL</h3><p>Leadership and match strategy.</p></div>
+<div class="card"><h3>CASUAL</h3><p>Play, connect and enjoy.</p></div>
+</div>
+</section>
+
+<section id="join">
+<div class="tag">RECRUITMENT OPEN</div>
+<h2>Join The United.</h2>
+<p class="sub">No minimum tier. No minimum level. Just bring your passion for BGMI.</p>
+
+<form id="joinForm">
+<label>BGMI Username *</label>
+<input name="username" required placeholder="Enter your in-game name">
+
+<label>BGMI UID *</label>
+<input name="uid" required inputmode="numeric" pattern="[0-9]{5,15}" placeholder="Enter your BGMI UID">
+
+<label>Preferred Role *</label>
+<select name="role" required>
+<option value="">Select your role</option>
+<option>Assaulter</option>
+<option>Sniper</option>
+<option>Support</option>
+<option>IGL</option>
+<option>Casual</option>
+</select>
+
+<label>Current Tier (Optional)</label>
+<input name="tier" placeholder="e.g. Crown, Ace, Platinum">
+
+<label>Playstyle *</label>
+<select name="playstyle" required>
+<option value="">Select playstyle</option>
+<option>Casual</option>
+<option>Competitive</option>
+<option>Both</option>
+</select>
+
+<label>Contact (Optional)</label>
+<input name="contact" placeholder="Optional contact detail">
+
+<button type="submit">SUBMIT APPLICATION ↗</button>
+<p id="formMessage" style="margin-top:14px;color:#00e5ff;font-size:13px"></p>
+</form>
+<p class="sub" style="margin-top:15px">Application submission does not automatically add you to the in-game clan.</p>
+</section>
+
+<section id="rules">
+<div class="tag">THE UNITED CODE</div>
+<h2>Our Rules.</h2>
+<ul class="rules">
+<li>Respect every member.</li>
+<li>No cheating or unfair play.</li>
+<li>Keep communication friendly.</li>
+<li>Support your teammates.</li>
+<li>Play fair and improve together.</li>
+</ul>
+</section>
+</main>
+
+<footer>
+<div class="logo">ZYPHER UNITED</div>
+<p>PLAY TOGETHER. RISE TOGETHER.</p>
+<p>Founded by ZYPHERXO</p>
+<p>© 2026 ZYPHER UNITED</p>
+</footer>
+
+<script>
+document.getElementById("joinForm").addEventListener("submit",function(e){
+e.preventDefault();
+document.getElementById("formMessage").textContent=
+"Application form is ready. Online submission will be activated after email setup.";
+});
+</script>
+</body>
+</html>
